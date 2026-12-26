@@ -1,0 +1,17 @@
+{
+  "name": "tuffcontrol-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord bot + WebSocket control relay for TuffClient PCs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "ws": "^8.18.0"
+  }
+}
